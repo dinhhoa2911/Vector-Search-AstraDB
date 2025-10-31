@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Neo4j</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <div class="login-container">
+    <h2>Neo4j Login</h2>
+    <form id="loginForm">
+      <label>URI:
+        <input type="text" id="uri" value="neo4j://127.0.0.1:7687" required>
+      </label>
+      <label>User:
+        <input type="text" id="user" value="neo4j" required>
+      </label>
+      <label>Password:
+        <input type="password" id="password" required>
+      </label>
+      <label>Database:
+        <input type="text" id="database" value="neo4j">
+      </label>
+      <button type="submit">Connect</button>
+    </form>
+    <p id="message"></p>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>
